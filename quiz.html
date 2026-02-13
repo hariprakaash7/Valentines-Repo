@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ff2e63">
+  <title>Valentine Quiz 💌</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="hearts"></div>
+
+  <div class="card-quiz">
+    <h1>Okay 😌💖</h1>
+    <p class="subtitle">Before I reveal something... answer these 👀</p>
+
+    <form id="quizForm" class="quiz">
+      <div class="q">
+        <label>1) What is my favorite color? 🎨</label>
+        <input type="text" id="q1" placeholder="Type your answer..." />
+      </div>
+
+      <div class="q">
+        <label>2) What is my favorite food? 🍕</label>
+        <input type="text" id="q2" placeholder="Type your answer..." />
+      </div>
+
+      <div class="q">
+        <label>3) Where was our first trip 🥺</label>
+        <input type="text" id="q3" placeholder="Type your answer..." />
+      </div>
+
+      <button type="submit" class="wide">Submit 💘</button>
+    </form>
+
+    <p id="result" class="result hidden"></p>
+
+    <div id="letter" class="letter hidden">
+      <h2>💌 A letter for you</h2>
+      <p>
+        I don’t know how to say this perfectly…<br><br>
+        But I love you. ❤️<br><br>
+        Not in a casual way. Not in a temporary way.<br>
+        In the “I choose you” way. Every time.<br><br>
+        Happy Valentine’s Day, my favorite person. 💖
+      </p>
+    </div>
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
